@@ -1,0 +1,56 @@
+{
+  "metrics": {
+    "XGBoost": {
+      "RMSLE": 0.2443447815410705,
+      "RMSE": 9677.272249001551,
+      "MAE": 6389.690240750025,
+      "R2": 0.8637594817396774
+    },
+    "LightGBM": {
+      "RMSLE": 0.2448111198595469,
+      "RMSE": 9689.415671180946,
+      "MAE": 6444.6848470099285,
+      "R2": 0.8634173472811032
+    },
+    "HistGradientBoosting": {
+      "RMSLE": 0.24857265471572612,
+      "RMSE": 9868.122828452635,
+      "MAE": 6503.619458176744,
+      "R2": 0.8583327506072598
+    },
+    "Ensemble": {
+      "RMSLE": 0.24043631444074925,
+      "RMSE": 9520.727718067048,
+      "MAE": 6296.921025911082,
+      "R2": 0.868131623702053
+    }
+  },
+  "weights": {
+    "XGBoost": 0.4,
+    "LightGBM": 0.5,
+    "HistGradientBoosting": 0.1
+  },
+  "rows": 138701,
+  "features": 26,
+  "quick": false,
+  "split": "80/10/10; metrics on held-out test",
+  "target_quantiles": [
+    7500.0,
+    20500.0,
+    35000.0,
+    57000.0,
+    142000.0
+  ],
+  "missing": {
+    "UtilizationTier": 0.6360876994398021,
+    "OperationalHoursMeter": 0.40838205924975307,
+    "TargetValue": 0.0,
+    "TransactionID": 0.0,
+    "AssetID": 0.0,
+    "ProductConfigID": 0.0,
+    "VendorPartnerID": 0.0,
+    "DataOriginCode": 0.0,
+    "ManufactureYear": 0.0,
+    "TransactionDate": 0.0
+  }
+}
