@@ -1,6 +1,5 @@
-data/
+venv/
 .venv/
-.git/
 __pycache__/
-notebooks/
-catboost_info/
+.git/
+.ipynb_checkpoints/

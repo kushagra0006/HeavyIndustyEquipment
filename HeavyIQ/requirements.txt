@@ -1,33 +1,10 @@
-numpy==1.26.4; python_version < "3.13"
-numpy==2.2.6; python_version >= "3.13" and python_version < "3.15"
-numpy==2.5.5; python_version >= "3.15"
-pandas==2.2.3; python_version < "3.15"
-pandas==3.1.2; python_version >= "3.15"
-scikit-learn==1.5.2; python_version < "3.15"
-scikit-learn==1.10.0; python_version >= "3.15"
-xgboost==2.1.4; python_version < "3.15"
-xgboost==3.4.1; python_version >= "3.15"
-lightgbm==4.5.0; python_version < "3.15"
-lightgbm==4.7.0; python_version >= "3.15"
-catboost==1.2.7; python_version < "3.13"
-catboost==1.2.8; python_version >= "3.13" and python_version < "3.15"
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+xgboost==3.4.1
+lightgbm==4.7.0
 joblib==1.4.2
-streamlit==1.41.1; python_version < "3.15"
-streamlit==1.68.0; python_version >= "3.15"
-fastapi==0.115.6; python_version < "3.15"
-fastapi==0.168.3; python_version >= "3.15"
+streamlit==1.68.0
+fastapi==0.168.3
 uvicorn==0.34.0
-
-
-
-numpy==1.26.4
-pandas==2.2.3
-scikit-learn==1.5.2
-xgboost==2.1.4
-lightgbm==4.5.0
-catboost==1.2.7
-joblib==1.4.2
-streamlit==1.41.1
-fastapi==0.115.6
-uvicorn==0.34.0
-pyarrow==17.0.0
+pyarrow==26.0.1
